@@ -61,6 +61,11 @@ python3 simulate.py --shots out
 
 GitHub runs it on every push. [AGENTS.md](AGENTS.md) explains the design, the rules each game follows and how to add one. It is written for AI coding agents, and works just as well for people.
 
+## Future enhancements
+
+- **Sound effects:** the board has no speaker, so this needs a small add-on, either a piezo buzzer or an I2S amplifier and speaker. Ideas include wall knocks and rolling noise for the marble, missile and explosion sounds, and win tunes, with a setting to turn sound off. See [the wiring options](docs/wiring.md#ideas-for-adding-sound).
+- **More games:** new ones will be added here over time.
+
 ## Credits and license
 
 Copyright (C) 2026 Unixgod2000. Licensed under the [GNU General Public License v3.0](LICENSE).

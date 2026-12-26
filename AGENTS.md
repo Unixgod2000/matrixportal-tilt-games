@@ -130,6 +130,7 @@ Most requests need either a settings change or one new `play_*` function.
 2. Add one line to `GAMES`. Names can be up to 10 characters.
 3. Put its tunable values in the settings block, under their own heading.
 4. Run `simulate.py`. It picks up new entries in `GAMES` by itself.
+5. Update the documentation in the same commit: the header of `code.py`, the game list and screenshot in `README.md`, and the games table in this file. The owner wants this repository kept current as games are added.
 
 ```python
 my_group = displayio.Group()
@@ -200,9 +201,9 @@ Earlier tests used bots that play properly. They solved 240 of 240 random mazes 
 - [ ] Measure the frame rate, starting with Starfire; it redraws everything each frame, so it is the heaviest game
 - [ ] Confirm the CircuitPython version on the board
 
-### Sound, discussed but not started
+### Future enhancement: sound
 
-The owner asked whether the board can make sound but hasn't chosen an option. Any version should have a setting to turn sound off.
+The owner wants audio output as a future enhancement. It hasn't been started, and the owner hasn't chosen between the options below. Any version should have a setting to turn sound off, and the games must still run with no sound hardware attached.
 
 The wiring below has not been tested.
 
